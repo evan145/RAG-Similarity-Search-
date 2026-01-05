@@ -44,7 +44,7 @@ while True:
     os.system("clear")
     
     # get user input
-    query = input(Fore.RED + "Enter your question about the syllabus for Chem 103: " + Style.RESET_ALL)
+    query = input(Fore.RED + "Enter your questions about the syllabus for Calc 222: " + Style.RESET_ALL)
     
     # retrieve texts
     retrieved_text = retriever.invoke(query)
